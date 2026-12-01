@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title"><title id="title">Harina de hueso calcinado</title>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#fffaf1"/><stop offset="100%" stop-color="#eaf4e3"/></linearGradient>
+  <linearGradient id="pow" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#f5f1e7"/><stop offset="100%" stop-color="#e6e0d2"/></linearGradient>
+</defs>
+<rect width="1200" height="900" rx="40" fill="url(#bg)"/>
+<path d="M0 660c139-74 294-92 443-56 132 31 245 93 387 100 136 6 240-31 370-103v299H0Z" fill="#78be42"/><path d="M0 729c193-34 364-3 526 74 152 73 394 80 674-9v106H0Z" fill="#318649"/>
+<g transform="translate(96,160)"><path d="M141 460c-28 0-50-24-46-52l48-324c3-25 25-44 50-44h346c25 0 47 19 50 44l48 324c4 28-18 52-46 52Z" fill="#fffdf7" stroke="#d8e0d5" stroke-width="4"/><rect x="153" y="186" width="412" height="154" rx="22" fill="#166a42"/><text x="359" y="260" text-anchor="middle" font-size="70" font-family="Arial, Helvetica, sans-serif" font-weight="800" fill="#fff">HARINA DE</text><text x="359" y="334" text-anchor="middle" font-size="70" font-family="Arial, Helvetica, sans-serif" font-weight="800" fill="#fff">HUESO</text><path d="M164 145c67-33 129-76 184-129 55 53 118 96 188 129" fill="none" stroke="#6fb13a" stroke-width="20" stroke-linecap="round"/><path d="M136 395c145 18 298 18 445 0" fill="none" stroke="#71b631" stroke-width="11" stroke-linecap="round"/><path d="M162 428c129 39 267 39 394 0" fill="none" stroke="#d9bf4e" stroke-width="10" stroke-linecap="round"/><rect x="263" y="366" width="190" height="72" rx="36" fill="#145636"/><text x="358" y="415" text-anchor="middle" font-size="42" font-family="Arial, Helvetica, sans-serif" font-weight="800" fill="#fff">50 KG</text></g>
+<g transform="translate(692,374)"><path d="M62 217c68-135 102-198 120-202 18-3 52 59 102 186 30 76 46 122 48 136H0c10-47 31-87 62-120Z" fill="url(#pow)"/><path d="M115 113c62 18 126 26 191 25m-226 91c84 21 167 31 249 30m-221 36c68 11 138 16 210 16" fill="none" stroke="#d7d1c2" stroke-width="10" stroke-linecap="round" opacity=".85"/></g>
+<g transform="translate(846,95) scale(.16)">
+<defs>
+  <linearGradient id="gBull" x1="0" y1="0" x2="0.2" y2="1">
+    <stop offset="0%" stop-color="#e03f43"/>
+    <stop offset="58%" stop-color="#b32830"/>
+    <stop offset="100%" stop-color="#1e1a1d"/>
+  </linearGradient>
+  <filter id="soft" x="-50%" y="-50%" width="200%" height="200%">
+    <feGaussianBlur stdDeviation="10" result="blur"/>
+    <feColorMatrix in="blur" type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 .55 0"/>
+  </filter>
+</defs>
+<path d="M60 76c10-34 36-62 66-72-26 27-38 52-42 84 17-22 40-34 62-36 21-2 37-1 68 0 22 1 45 13 62 36-3-31-15-58-42-84 33 12 56 38 67 71 8 25 6 52-5 71-6-17-15-28-24-33 3 23-4 40-22 52-7-8-16-13-26-16 0 23-1 54-1 95 0 41-17 77-57 112-40-35-56-71-56-112V149c-9 3-18 8-25 16-18-12-25-29-22-52-9 5-18 16-24 33-12-20-14-45-5-70Z" fill="url(#gBull)"/>
+<g fill="#fff8f7" opacity=".95">
+  <path d="M96 258c14-16 33-24 56-24s42 8 56 24c-14 11-32 16-56 16s-42-5-56-16Z"/>
+  <path d="M132 171c-17 0-29 16-29 35 0 7 1 13 4 18l35-9c9-2 16-6 20-11-3-20-14-33-30-33Zm96 0c-16 0-27 13-30 33 4 5 11 9 20 11l35 9c3-5 4-11 4-18 0-19-12-35-29-35Z" opacity=".92"/>
+  <path d="M180 171c26 0 40 20 40 49 0 31-17 54-40 54s-40-23-40-54c0-29 14-49 40-49Z" opacity=".16"/>
+  <ellipse cx="151" cy="205" rx="8" ry="10" fill="#1e1a1d"/>
+  <ellipse cx="209" cy="205" rx="8" ry="10" fill="#1e1a1d"/>
+  <path d="M151 199c2 0 4 2 4 5 0 2-2 4-4 4s-4-2-4-4c0-3 2-5 4-5Zm58 0c2 0 4 2 4 5 0 2-2 4-4 4s-4-2-4-4c0-3 2-5 4-5Z" fill="#fff" opacity=".9"/>
+  <path d="M165 281c0-10 7-19 15-19s15 9 15 19c0 9-7 14-15 14s-15-5-15-14Z" fill="#fff1ef"/>
+  <path d="M176 253h8v26h-8z" fill="#1e1a1d" opacity=".8"/>
+  <path d="M116 251c8 11 20 18 35 22-2-18-12-38-29-56l-6 34Zm128 0c-8 11-20 18-35 22 2-18 12-38 29-56l6 34Z" fill="#fff8f7" opacity=".95"/>
+  <ellipse cx="171" cy="288" rx="6" ry="8" fill="#1e1a1d"/>
+  <ellipse cx="189" cy="288" rx="6" ry="8" fill="#1e1a1d"/>
+</g>
+</g>
+<g transform="translate(836,160)"><circle cx="152" cy="88" r="64" fill="#fff" opacity=".9"/><path d="M118 99c14-14 27-21 34-21 24 0 43 19 43 43 0 23-19 42-43 42-19 0-33-10-42-29" fill="none" stroke="#73b83b" stroke-width="16" stroke-linecap="round"/><path d="M88 116c9-50 53-91 106-96" fill="none" stroke="#d0df64" stroke-width="12" stroke-linecap="round"/></g>
+</svg>

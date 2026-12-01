@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 260" role="img" aria-labelledby="title"><title id="title">INAGROCORD SAS</title>
+<defs>
+  <linearGradient id="gLine" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#39a14d"/><stop offset="100%" stop-color="#9fd13d"/></linearGradient>
+</defs>
+<rect width="1040" height="260" fill="transparent"/>
+<g transform="translate(40,48)">
+  <text x="0" y="100" font-size="94" font-family="Arial, Helvetica, sans-serif" font-weight="800" fill="#0b7842" letter-spacing="1">INAGROCORD SAS</text>
+  <rect x="0" y="120" width="760" height="52" rx="0" fill="url(#gLine)"/>
+  <text x="18" y="157" font-size="38" font-family="Arial, Helvetica, sans-serif" font-weight="700" fill="#fff">INDUSTRIA AGROPECUARIA CORDERO SAS</text>
+</g>
+<g transform="translate(805,10) scale(.58)">
+<defs>
+  <linearGradient id="gBull" x1="0" y1="0" x2="0.2" y2="1">
+    <stop offset="0%" stop-color="#e03f43"/>
+    <stop offset="58%" stop-color="#b32830"/>
+    <stop offset="100%" stop-color="#1e1a1d"/>
+  </linearGradient>
+  <filter id="soft" x="-50%" y="-50%" width="200%" height="200%">
+    <feGaussianBlur stdDeviation="10" result="blur"/>
+    <feColorMatrix in="blur" type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 .55 0"/>
+  </filter>
+</defs>
+<path d="M60 76c10-34 36-62 66-72-26 27-38 52-42 84 17-22 40-34 62-36 21-2 37-1 68 0 22 1 45 13 62 36-3-31-15-58-42-84 33 12 56 38 67 71 8 25 6 52-5 71-6-17-15-28-24-33 3 23-4 40-22 52-7-8-16-13-26-16 0 23-1 54-1 95 0 41-17 77-57 112-40-35-56-71-56-112V149c-9 3-18 8-25 16-18-12-25-29-22-52-9 5-18 16-24 33-12-20-14-45-5-70Z" fill="url(#gBull)"/>
+<g fill="#fff8f7" opacity=".95">
+  <path d="M96 258c14-16 33-24 56-24s42 8 56 24c-14 11-32 16-56 16s-42-5-56-16Z"/>
+  <path d="M132 171c-17 0-29 16-29 35 0 7 1 13 4 18l35-9c9-2 16-6 20-11-3-20-14-33-30-33Zm96 0c-16 0-27 13-30 33 4 5 11 9 20 11l35 9c3-5 4-11 4-18 0-19-12-35-29-35Z" opacity=".92"/>
+  <path d="M180 171c26 0 40 20 40 49 0 31-17 54-40 54s-40-23-40-54c0-29 14-49 40-49Z" opacity=".16"/>
+  <ellipse cx="151" cy="205" rx="8" ry="10" fill="#1e1a1d"/>
+  <ellipse cx="209" cy="205" rx="8" ry="10" fill="#1e1a1d"/>
+  <path d="M151 199c2 0 4 2 4 5 0 2-2 4-4 4s-4-2-4-4c0-3 2-5 4-5Zm58 0c2 0 4 2 4 5 0 2-2 4-4 4s-4-2-4-4c0-3 2-5 4-5Z" fill="#fff" opacity=".9"/>
+  <path d="M165 281c0-10 7-19 15-19s15 9 15 19c0 9-7 14-15 14s-15-5-15-14Z" fill="#fff1ef"/>
+  <path d="M176 253h8v26h-8z" fill="#1e1a1d" opacity=".8"/>
+  <path d="M116 251c8 11 20 18 35 22-2-18-12-38-29-56l-6 34Zm128 0c-8 11-20 18-35 22 2-18 12-38 29-56l6 34Z" fill="#fff8f7" opacity=".95"/>
+  <ellipse cx="171" cy="288" rx="6" ry="8" fill="#1e1a1d"/>
+  <ellipse cx="189" cy="288" rx="6" ry="8" fill="#1e1a1d"/>
+</g>
+</g>
+</svg>

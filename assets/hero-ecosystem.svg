@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1100" role="img" aria-labelledby="title"><title id="title">Ilustración agroindustrial INAGROCORD</title>
+<defs>
+  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#eff7ff"/><stop offset="100%" stop-color="#fbf9ef"/></linearGradient>
+  <linearGradient id="hill" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#7ec244"/><stop offset="100%" stop-color="#2d7d44"/></linearGradient>
+  <linearGradient id="field" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#c7d95e"/><stop offset="100%" stop-color="#6cae38"/></linearGradient>
+  <linearGradient id="red" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#e14649"/><stop offset="100%" stop-color="#201b1e"/></linearGradient>
+  <filter id="shadow" x="-50%" y="-50%" width="200%" height="200%"><feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#113421" flood-opacity=".16"/></filter>
+</defs>
+<rect width="1600" height="1100" rx="44" fill="url(#sky)"/>
+<circle cx="1340" cy="170" r="74" fill="#ffeaa3" opacity=".75"/>
+<g opacity=".7"><path d="M104 181c55-43 131-43 187 0" fill="#fff"/><path d="M892 118c41-27 93-27 133 0" fill="#fff"/><path d="M1137 234c58-39 127-39 185 0" fill="#fff"/></g>
+<path d="M0 770c176-145 368-197 575-154 96 20 175 56 249 98 115 64 241 103 396 71 140-29 252-106 380-222v537H0Z" fill="url(#hill)"/>
+<path d="M0 842c153-86 309-114 468-82 76 15 167 54 245 97 95 52 207 87 335 76 168-15 320-102 552-263v430H0Z" fill="url(#field)"/>
+<g filter="url(#shadow)">
+  <rect x="1046" y="305" width="300" height="320" rx="38" fill="#fffefc"/>
+  <rect x="1088" y="422" width="72" height="160" rx="24" fill="#ced9cf"/>
+  <rect x="1186" y="378" width="72" height="204" rx="24" fill="#bcc9bf"/>
+  <rect x="1284" y="338" width="24" height="244" rx="12" fill="#aebcaf"/>
+  <rect x="1320" y="286" width="22" height="296" rx="11" fill="#aebcaf"/>
+  <path d="M1088 422h72v38h-72Zm98-44h72v34h-72Z" fill="#9eb58e"/>
+  <path d="M1046 553h300v72c0 21-17 38-38 38h-224c-21 0-38-17-38-38Z" fill="#1d6f46"/>
+  <circle cx="1111" cy="623" r="16" fill="#d4df69"/><circle cx="1166" cy="623" r="16" fill="#d4df69"/><circle cx="1221" cy="623" r="16" fill="#d4df69"/>
+</g>
+<g filter="url(#shadow)">
+  <path d="M818 710c0-80 54-145 131-167 66-19 170-21 246 17 67 34 105 95 105 156 0 123-140 155-244 155-98 0-238-23-238-161Z" fill="#fffaf1"/>
+  <ellipse cx="960" cy="624" rx="46" ry="32" fill="#45291d"/>
+  <ellipse cx="1126" cy="624" rx="46" ry="32" fill="#45291d"/>
+  <path d="M905 596c-31-42-35-82-14-120 49-90 203-104 290-46 42 28 66 67 70 116-44-48-93-69-162-67-82 2-137 33-184 117Z" fill="#7d4a2d"/>
+  <path d="M878 597c48-78 103-115 191-119 67-3 118 19 164 70-38-6-71 4-93 28-23 25-31 59-31 112-55 29-149 35-217 18-78-19-115-50-115-109 0-12 3-23 8-32 11 11 25 19 40 25 1-2 3-5 6-9 12-16 28-24 47-24Z" fill="#b2673b"/>
+  <path d="M977 706c15-10 31-14 49-14s34 4 48 14c-17 14-33 20-48 20-18 0-34-6-49-20Z" fill="#fff3f0"/>
+  <path d="M863 562c27-87 63-160 187-171-26 30-39 57-40 96 45-44 99-45 141-42 58 5 86 24 115 68-18-11-31-14-38-14 6 39-5 69-36 88-17-11-37-15-54-15 0 0 0 136 0 215 0 3-1 6-2 9-44 43-77 66-101 71-25-5-59-28-103-71-1-3-2-6-2-9V572c-17 0-37 4-54 15-31-19-42-49-36-88-7 0-20 3-37 14Z" fill="url(#red)" opacity=".18"/>
+</g>
+<g filter="url(#shadow)">
+  <path d="M195 575c66-40 115-78 161-139l110 50c-10 28-17 55-21 81l70-15c26-5 52 12 57 39l26 135c4 19-10 36-30 36H186c-20 0-35-18-31-38l17-103c5-34 20-62 45-84l-22-62Z" fill="#fffdf8"/>
+  <path d="M195 575c66-40 115-78 161-139l110 50c-10 28-17 55-21 81l70-15c26-5 52 12 57 39l26 135c4 19-10 36-30 36H186c-20 0-35-18-31-38l17-103c5-34 20-62 45-84l-22-62Z" fill="#f7f3ea"/>
+  <path d="M256 531h282c8 0 14 6 14 14v24H246v-24c0-8 6-14 14-14Z" fill="#1b6a44"/>
+  <text x="401" y="629" font-size="58" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="800" fill="#0d5f3b">HARINA</text>
+  <text x="401" y="697" font-size="58" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="800" fill="#0d5f3b">CALCINADA</text>
+  <path d="M233 515c62-33 109-67 143-109 33 31 88 67 165 109" fill="none" stroke="#76b83c" stroke-width="18" stroke-linecap="round"/>
+  <path d="M225 751c108 15 201 15 321 0" fill="none" stroke="#71b631" stroke-width="12" stroke-linecap="round" opacity=".8"/>
+  <path d="M248 767c96 33 191 33 286 0" fill="none" stroke="#d7bf51" stroke-width="10" stroke-linecap="round" opacity=".9"/>
+</g>
+<g transform="translate(162,185)">
+  <path d="M0 96c56-45 113-58 171-39C143 21 127 0 127 0c76 8 134 50 175 118-70-14-125-6-170 24-4-15-14-27-31-34-32-13-64-17-101-12Zm58 131C125 132 188 83 252 80c-59 29-111 81-164 147-14 18-33 35-56 52 11-20 20-37 26-52Z" fill="#4eb13b" opacity=".9"/>
+</g>
+<g transform="translate(1220,100) scale(.22)">
+<defs>
+  <linearGradient id="gBull" x1="0" y1="0" x2="0.2" y2="1">
+    <stop offset="0%" stop-color="#e03f43"/>
+    <stop offset="58%" stop-color="#b32830"/>
+    <stop offset="100%" stop-color="#1e1a1d"/>
+  </linearGradient>
+  <filter id="soft" x="-50%" y="-50%" width="200%" height="200%">
+    <feGaussianBlur stdDeviation="10" result="blur"/>
+    <feColorMatrix in="blur" type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 .55 0"/>
+  </filter>
+</defs>
+<path d="M60 76c10-34 36-62 66-72-26 27-38 52-42 84 17-22 40-34 62-36 21-2 37-1 68 0 22 1 45 13 62 36-3-31-15-58-42-84 33 12 56 38 67 71 8 25 6 52-5 71-6-17-15-28-24-33 3 23-4 40-22 52-7-8-16-13-26-16 0 23-1 54-1 95 0 41-17 77-57 112-40-35-56-71-56-112V149c-9 3-18 8-25 16-18-12-25-29-22-52-9 5-18 16-24 33-12-20-14-45-5-70Z" fill="url(#gBull)"/>
+<g fill="#fff8f7" opacity=".95">
+  <path d="M96 258c14-16 33-24 56-24s42 8 56 24c-14 11-32 16-56 16s-42-5-56-16Z"/>
+  <path d="M132 171c-17 0-29 16-29 35 0 7 1 13 4 18l35-9c9-2 16-6 20-11-3-20-14-33-30-33Zm96 0c-16 0-27 13-30 33 4 5 11 9 20 11l35 9c3-5 4-11 4-18 0-19-12-35-29-35Z" opacity=".92"/>
+  <path d="M180 171c26 0 40 20 40 49 0 31-17 54-40 54s-40-23-40-54c0-29 14-49 40-49Z" opacity=".16"/>
+  <ellipse cx="151" cy="205" rx="8" ry="10" fill="#1e1a1d"/>
+  <ellipse cx="209" cy="205" rx="8" ry="10" fill="#1e1a1d"/>
+  <path d="M151 199c2 0 4 2 4 5 0 2-2 4-4 4s-4-2-4-4c0-3 2-5 4-5Zm58 0c2 0 4 2 4 5 0 2-2 4-4 4s-4-2-4-4c0-3 2-5 4-5Z" fill="#fff" opacity=".9"/>
+  <path d="M165 281c0-10 7-19 15-19s15 9 15 19c0 9-7 14-15 14s-15-5-15-14Z" fill="#fff1ef"/>
+  <path d="M176 253h8v26h-8z" fill="#1e1a1d" opacity=".8"/>
+  <path d="M116 251c8 11 20 18 35 22-2-18-12-38-29-56l-6 34Zm128 0c-8 11-20 18-35 22 2-18 12-38 29-56l6 34Z" fill="#fff8f7" opacity=".95"/>
+  <ellipse cx="171" cy="288" rx="6" ry="8" fill="#1e1a1d"/>
+  <ellipse cx="189" cy="288" rx="6" ry="8" fill="#1e1a1d"/>
+</g>
+</g>
+</svg>

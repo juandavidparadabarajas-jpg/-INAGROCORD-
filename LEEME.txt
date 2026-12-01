@@ -1,0 +1,9 @@
+INAGROCORD S.A.S. — SITIO WEB CORPORATIVO
+
+1. Abra index.html en el navegador. No se requiere instalación, dependencias ni servidor.
+2. Para publicar, suba index.html, styles.css, script.js y la carpeta assets a la raíz de un repositorio de GitHub. En Settings > Pages, seleccione Deploy from a branch, rama main, carpeta / (root). También puede importar el repositorio a Vercel como sitio estático.
+3. Edite CONTACTO al principio de script.js: whatsapp = número oficial con código de país, sin + ni espacios; email = correo oficial. Ejemplo de sintaxis: { whatsapp: '', email: '' }. Se habilitará el enlace de envío al canal real. Sin ellos, el formulario solo permite preparar, copiar y guardar solicitudes; no realiza envíos.
+4. Antes de publicar, confirme fichas técnicas, categorías de compra/venta, alcance de recolección, datos oficiales y requisitos de privacidad. No se han añadido datos de contacto, certificados, porcentajes ni direcciones no suministrados. El procedimiento de recolección es una orientación, no una condición contractual.
+5. SEO básico incluido: título, descripción, metadatos sociales, HTML semántico y datos estructurados de organización. Una vez tenga dominio, agregue URL canónica y configure Search Console. No se garantiza posición de búsqueda.
+6. La animación y el icono usan el toro recortado del logo original. Las muestras del catálogo y la imagen de aceite son detalles del material del proyecto. Las fotografías de ganado son de referencia: Pexels (https://www.pexels.com/photo/422218/) y Unsplash (https://images.unsplash.com/photo-1546445317-29f4545e9d53).
+7. El sitio no incluye cookies de seguimiento, analytics, pagos, backend ni formulario que almacene datos. Revise la política de tratamiento de datos antes de conectar servicios externos.
