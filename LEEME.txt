@@ -6,4 +6,14 @@ INAGROCORD S.A.S. — SITIO WEB CORPORATIVO
 4. Antes de publicar, confirme fichas técnicas, categorías de compra/venta, alcance de recolección, datos oficiales y requisitos de privacidad. No se han añadido datos de contacto, certificados, porcentajes ni direcciones no suministrados. El procedimiento de recolección es una orientación, no una condición contractual.
 5. SEO básico incluido: título, descripción, metadatos sociales, HTML semántico y datos estructurados de organización. Una vez tenga dominio, agregue URL canónica y configure Search Console. No se garantiza posición de búsqueda.
 6. La animación y el icono usan el toro recortado del logo original. Las muestras del catálogo y la imagen de aceite son detalles del material del proyecto. Las fotografías de ganado son de referencia: Pexels (https://www.pexels.com/photo/422218/) y Unsplash (https://images.unsplash.com/photo-1546445317-29f4545e9d53).
-7. El sitio no incluye cookies de seguimiento, analytics, pagos, backend ni formulario que almacene datos. Revise la política de tratamiento de datos antes de conectar servicios externos.
+7. El sitio no incluye cookies de seguimiento, analytics, pagos, formulario que almacene datos. Revise la política de tratamiento de datos antes de conectar servicios externos.
+
+Panel de administración
+Abra INICIAR-PANEL.cmd desde esta carpeta. El programa abre el login en http://127.0.0.1:8787/admin.
+Seleccione una página y edite textos, imágenes, logos, enlaces o fichas de producto. Pulse Guardar cambios y Ver página para comprobar el resultado.
+Los cambios se escriben directamente en los HTML originales y las imágenes nuevas se guardan en assets. La copia anterior de cada página se conserva en %LOCALAPPDATA%/InagrocordPanel.
+El usuario y la clave se verifican mediante hashes en un archivo privado fuera del proyecto.
+
+Publicación
+Para actualizar el sitio alojado en Cloudflare, suba los archivos públicos modificados y assets. El servicio Python del panel debe estar en ejecución para iniciar sesión y guardar cambios.
+El acceso remoto utiliza panel.inagrocord.com conectado al servicio mediante Cloudflare Tunnel. El archivo admin/index.html sirve de acceso al panel.

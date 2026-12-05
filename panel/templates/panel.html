@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="es-CO">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>{{ 'Editor de páginas' if key else 'Iniciar sesión' }} · INAGROCORD</title>
+  <link rel="icon" href="/assets/toro-inagrocord.png">
+  <link rel="stylesheet" href="{{ url_for('static',filename='panel.css') }}">
+  <script defer src="{{ url_for('static',filename='panel.js') }}"></script>
+</head>
+<body>
+{% macro icon(name) -%}<svg class="icon" aria-hidden="true"><use href="{{ url_for('static',filename='icons.svg') }}#{{name}}"/></svg>{%- endmacro %}
+{% macro messages() -%}{% for msg in get_flashed_messages() %}<p class="message" role="status">{{msg}}</p>{% endfor %}{%- endmacro %}
+{% macro page_name(slug) -%}{{ 'Página de inicio' if slug=='inicio' else slug.replace('-',' ')|capitalize }}{%- endmacro %}
+{% if not key %}
+<main class="login-layout">
+  <section class="login-card">
+    <div class="login-content">
+      <img class="login-logo" src="/assets/logo-original.png" alt="INAGROCORD SAS">
+      <div class="login-title"><h1>Iniciar sesión</h1><p>Acceda al panel de administración de INAGROCORD.</p></div>
+      {{messages()}}
+      <form method="post">
+        <input type="hidden" name="token" value="{{session.token}}">
+        <label for="user">Usuario</label>
+        <div class="entry">{{icon('user')}}<input id="user" name="user" autocomplete="username" required></div>
+        <label for="password">Contraseña</label>
+        <div class="entry">{{icon('lock')}}<input id="password" type="password" name="password" autocomplete="current-password" required><button type="button" id="show-password" aria-label="Mostrar contraseña" aria-pressed="false" title="Mostrar contraseña">{{icon('eye')}}</button></div>
+        <button class="primary login-submit">Entrar al panel {{icon('arrow')}}</button>
+      </form>
+      <a class="back" href="/">{{icon('back')}} Volver al sitio</a>
+    </div>
+    <div class="login-photo"><img src="/assets/ganado-en-pradera.webp" alt="Ganado en una pradera"></div>
+  </section>
+</main>
+{% else %}
+<div class="workspace">
+  <aside class="sidebar">
+    <a class="brand" href="/admin/inicio"><img src="/assets/logo-original.png" alt="INAGROCORD · Inicio del panel"></a>
+    <nav aria-label="Páginas del sitio"><h2>Páginas del sitio</h2>
+      {% for slug in pages %}<a href="/admin/{{slug}}" {% if key==slug %}aria-current="page"{% endif %}>{{icon('home' if slug=='inicio' else 'page')}}{{page_name(slug)}}</a>{% endfor %}
+      <a href="/admin/productos/crear">{{icon('box')}} Crear producto</a>
+    </nav>
+    <form action="/admin/salir" method="post" class="logout"><input type="hidden" name="token" value="{{session.token}}"><button>{{icon('exit')}} Cerrar sesión</button></form>
+  </aside>
+  <main class="editor">
+    <div class="page-head"><div><p class="context">Editor de páginas</p><h1>{{page_name(key)}}</h1></div><a class="secondary" href="/{{'' if key=='inicio' else key+'/'}}" target="_blank" rel="noopener">{{icon('external')}} Ver página</a></div>
+    <div class="mobile-pages"><label for="page-picker">Página para editar</label><select id="page-picker">{% for slug in pages %}<option value="/admin/{{slug}}" {% if slug==key %}selected{% endif %}>{{page_name(slug)}}</option>{% endfor %}<option value="/admin/productos/crear">Crear producto</option></select></div>
+    {{messages()}}
+    <aside class="notice">{{icon('info')}}<div><strong>Antes de editar</strong><p>Cada cambio se guarda directamente en los archivos de INAGROCORD. Edite la página seleccionada, pulse Guardar cambios y revise el resultado en Ver página. El sitio publicado se actualiza al subir los archivos modificados a Cloudflare.</p></div></aside>
+    <form method="post" enctype="multipart/form-data" id="editor-form">
+      <input type="hidden" name="token" value="{{session.token}}"><input type="hidden" name="version" value="{{version}}">
+      {% for code,title,hint in [('text','Textos y nombres','Títulos, párrafos y etiquetas'),('image','Imágenes y logos','Fotografías, marca y descripciones'),('link','Enlaces y contacto','Direcciones, mapa y metadatos')] %}
+      <details class="category"><summary><span class="tile">{{icon(code)}}</span><span><strong>{{title}}</strong><small>{{hint}}</small></span>{{icon('chevron')}}</summary>
+        <div class="fields">{% for region,fields in groups[code].items() %}<details class="region"><summary>{{region}} {{icon('chevron')}}</summary>
+          <div class="field-list">{% for f in fields %}<label>{{f.value.strip()|truncate(65) if f.attr=='texto' else f.label}}
+          {% if f.attr=='imagen' %}<img class="preview" alt="" loading="lazy" src="/{{f.value.removeprefix('../')}}"><input type="file" name="field{{f.index}}" accept="image/png,image/jpeg,image/webp">
+          {% else %}<textarea rows="{{3 if f.value|length>100 else 1}}" name="field{{f.index}}">{{f.value}}</textarea>{% endif %}</label>
+          {% endfor %}</div></details>{% endfor %}</div>
+      </details>{% endfor %}
+      {% if products %}<details class="category"><summary><span class="tile">{{icon('box')}}</span><span><strong>Fichas de productos</strong><small>Contenido de «Ver especificaciones»</small></span>{{icon('chevron')}}</summary>
+        <div class="fields">{% for slug,p in products.items() %}<details class="region"><summary>{{p.titulo}} {{icon('chevron')}}</summary><div class="field-list">
+          <label>Nombre<input name="{{slug}}-titulo" value="{{p.titulo}}" required></label>
+          <label>Descripción<textarea name="{{slug}}-descripcion">{{p.descripcion}}</textarea></label>
+          <label>Características · una por línea<textarea rows="4" name="{{slug}}-datos">{{p.datos|join('\n')}}</textarea></label>
+          <label>Foto de la ficha<img class="preview" loading="lazy" src="/{{p.imagen}}" alt=""><input type="file" name="{{slug}}-imagen" accept="image/png,image/jpeg,image/webp"></label>
+        </div></details>{% endfor %}</div></details>{% endif %}
+      <div class="actions"><button class="primary">{{icon('save')}} Guardar cambios</button><span class="save-status" role="status">Archivos de la carpeta original</span></div>
+    </form>
+  </main>
+</div>
+{% endif %}
+</body></html>

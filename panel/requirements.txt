@@ -1,0 +1,4 @@
+Flask>=3.1,<4
+beautifulsoup4>=4.13,<5
+Pillow>=12,<14
+waitress>=3,<4

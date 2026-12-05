@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="es-CO">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Crear producto · INAGROCORD</title>
+  <link rel="stylesheet" href="{{url_for('static',filename='panel.css')}}">
+  <script defer src="{{url_for('static',filename='panel.js')}}"></script>
+</head>
+<body>
+<main class="editor">
+  <a class="back" href="/admin/inicio">← Volver al panel</a>
+  <div class="page-head"><h1>Crear producto</h1></div>
+  <p class="notice">Complete la información y seleccione una foto. Al guardar se añadirá una tarjeta al catálogo y su ficha de especificaciones.</p>
+  {% for message in get_flashed_messages() %}<p class="message" role="status">{{message}}</p>{% endfor %}
+  <form method="post" enctype="multipart/form-data" id="editor-form">
+    <input type="hidden" name="token" value="{{session.token}}">
+    <input type="hidden" name="product_id" value="{{product_id}}">
+    <div class="category fields field-list">
+      <label>Nombre del producto<input name="title" required maxlength="120" value="{{values.get('title','')}}"></label>
+      <label>Descripción<textarea name="description" rows="4" required maxlength="2000">{{values.get('description','')}}</textarea></label>
+      <label>Categoría<select name="category" required>{% for value,label in categories.items() %}<option value="{{value}}" {% if values.get('category')==value %}selected{% endif %}>{{label}}</option>{% endfor %}</select></label>
+      <label>Foto del producto · PNG, JPEG o WebP<input type="file" name="photo" accept="image/png,image/jpeg,image/webp" required></label>
+      <label>Características · una por línea<textarea name="characteristics" rows="5" maxlength="4000">{{values.get('characteristics','')}}</textarea></label>
+    </div>
+    <div class="actions"><button class="primary">Crear producto</button><span class="save-status" role="status">Se guardará en la carpeta original</span></div>
+  </form>
+</main>
+</body>
+</html>

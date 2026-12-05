@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="es-CO">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Ingresar al panel · INAGROCORD</title>
+  <style>
+    body{margin:0;background:#f5f5ee;color:#17372e;font:16px/1.6 Arial,sans-serif;display:grid;place-items:center;min-height:100vh}
+    main{background:white;border:1px solid #d6dfd8;border-radius:16px;max-width:420px;padding:32px;margin:20px}
+    img{width:250px;max-width:100%}h1{font-size:28px}a{display:inline-block;background:#104635;color:white;padding:12px 18px;border-radius:8px;text-decoration:none}
+  </style>
+</head>
+<body>
+  <main><img src="../assets/logo-original.png" alt="INAGROCORD"><h1>Administrar la página</h1>
+    <p id="instructions">Ingrese con su cuenta de administración para editar la página.</p>
+    <a id="login" href="https://panel.inagrocord.com/admin">Abrir login</a>
+  </main>
+  <script>
+    const local = ['localhost', '127.0.0.1', ''].includes(location.hostname);
+    const login = document.getElementById('login');
+    if (local) {
+      login.href = 'http://127.0.0.1:8787/admin';
+      document.getElementById('instructions').textContent = 'Abra INICIAR-PANEL.cmd en la carpeta INAGROCORD y después pulse Abrir login.';
+      location.replace(login.href);
+    }
+  </script>
+</body>
+</html>
