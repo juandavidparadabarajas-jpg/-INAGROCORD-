@@ -1,0 +1,21 @@
+CREATE TABLE IF NOT EXISTS pages (
+  path TEXT PRIMARY KEY,
+  html TEXT NOT NULL,
+  previous_html TEXT,
+  version TEXT NOT NULL,
+  updated_at INTEGER NOT NULL
+);
+CREATE TABLE IF NOT EXISTS sessions (
+  token_hash TEXT PRIMARY KEY,
+  expires INTEGER NOT NULL
+);
+CREATE TABLE IF NOT EXISTS attempts (
+  key TEXT PRIMARY KEY,
+  count INTEGER NOT NULL,
+  expires INTEGER NOT NULL
+);
+CREATE TABLE IF NOT EXISTS media (
+  name TEXT PRIMARY KEY,
+  mime TEXT NOT NULL,
+  bytes BLOB NOT NULL
+);

@@ -1,0 +1,17 @@
+{
+  "name": "inagrocord",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node herramientas/preparar.mjs",
+    "dev": "node herramientas/local.mjs",
+    "deploy": "node herramientas/publicar.mjs",
+    "test": "node --test servidor/worker.test.mjs"
+  },
+  "dependencies": {
+    "linkedom": "^0.18.12"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}

@@ -1,2 +1,5 @@
 @echo off
-call "%~dp0panel\iniciar.cmd"
+cd /d "%~dp0"
+if not exist node_modules call npm install --no-audit --no-fund
+call npm run dev
+pause

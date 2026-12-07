@@ -1,0 +1,30 @@
+[
+  {
+    "path": "/index.html",
+    "title": "Página de inicio"
+  },
+  {
+    "path": "/chicharron-de-res/index.html",
+    "title": "Chicharrón de res"
+  },
+  {
+    "path": "/harina-de-carne/index.html",
+    "title": "Harina de carne"
+  },
+  {
+    "path": "/harina-de-hueso-calcinado/index.html",
+    "title": "Harina de hueso calcinado"
+  },
+  {
+    "path": "/hueso-de-res-calcinado/index.html",
+    "title": "Hueso de res calcinado"
+  },
+  {
+    "path": "/recoleccion-de-aceite-de-cocina-usado/index.html",
+    "title": "Recolección de aceite de cocina usado"
+  },
+  {
+    "path": "/sebo-de-res/index.html",
+    "title": "Sebo de res"
+  }
+]
