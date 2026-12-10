@@ -1,5 +1,6 @@
 {
   "name": "yellow-darkness-38c2",
+  "account_id": "eeb0c40aa5493a381de64758634fafab",
   "main": "servidor/worker.mjs",
   "compatibility_date": "2026-12-07",
   "assets": {
